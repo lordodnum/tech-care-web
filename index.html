@@ -159,6 +159,46 @@
             border-color: var(--bg-gradient-end);
         }
 
+        /* Antes y después */
+        .ad-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .ad-grid figure {
+            margin: 0;
+            position: relative;
+        }
+
+        .ad-grid img {
+            display: block;
+            width: 100%;
+            height: auto;
+            aspect-ratio: 3 / 4;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .ad-grid figcaption {
+            position: absolute;
+            top: 8px;
+            left: 8px;
+            font-family: 'Rajdhani', sans-serif;
+            font-weight: 800;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            padding: 4px 10px;
+            border-radius: 20px;
+            color: var(--white);
+            background-color: rgba(0, 0, 0, 0.65);
+        }
+
+        .ad-grid figure.despues figcaption {
+            background-color: var(--bg-gradient-end);
+        }
+
         .footer {
             text-align: center;
             font-size: 0.9rem;
@@ -236,6 +276,27 @@
             </ul>
             <a href="https://wa.me/56967040662?text=Hola%20Tech%20Care,%20me%20interesa%20el%20Plan%20B%20Listo%20para%20Usar"
                 class="btn-techcare">Cotizar Plan B</a>
+        </div>
+
+        <div class="card">
+            <h2>Antes y después</h2>
+            <p><i>Mantención real hecha por Tech Care.</i></p>
+            <div class="ad-grid">
+                <figure>
+                    <img src="antes.jpg" width="540" height="720" loading="lazy"
+                        alt="Procesador de notebook con pasta térmica vieja, seca y agrietada">
+                    <figcaption>Antes</figcaption>
+                </figure>
+                <figure class="despues">
+                    <img src="despues.jpg" width="540" height="720" loading="lazy"
+                        alt="El mismo procesador limpio y con pasta térmica nueva">
+                    <figcaption>Después</figcaption>
+                </figure>
+            </div>
+            <ul>
+                <li><strong>Antes:</strong> pasta térmica seca y agrietada, el equipo se calienta.</li>
+                <li><strong>Después:</strong> procesador limpio y pasta térmica nueva.</li>
+            </ul>
         </div>
 
         <div class="card">
