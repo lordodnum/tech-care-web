@@ -199,6 +199,49 @@
             background-color: var(--bg-gradient-end);
         }
 
+        /* Preguntas frecuentes */
+        .faq details {
+            border-top: 1px solid #e5e8ef;
+        }
+
+        .faq details:last-child {
+            border-bottom: 1px solid #e5e8ef;
+        }
+
+        .faq summary {
+            list-style: none;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            padding: 14px 0;
+            font-weight: 700;
+            color: var(--dark-blue-text);
+        }
+
+        .faq summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .faq summary::after {
+            content: "+";
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 1.6rem;
+            line-height: 1;
+            color: var(--bg-gradient-end);
+            flex: none;
+        }
+
+        .faq details[open] summary::after {
+            content: "−";
+        }
+
+        .faq details p {
+            margin: 0 0 14px;
+            color: #555;
+        }
+
         .footer {
             text-align: center;
             font-size: 0.9rem;
@@ -238,6 +281,70 @@
             fill: white;
         }
     </style>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Cuánto demora el servicio?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "El equipo queda listo en un plazo de hasta 48 horas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Tiene garantía?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. Todos los trabajos tienen 3 meses de garantía."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Pierdo mis archivos al formatear?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En el Plan B y en el Pack \"Revive tu PC\" respaldamos hasta 20 GB de tus archivos. El Plan A no incluye respaldo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué versión de Windows instalan?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Windows 10 u 11."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Las licencias de Windows y Office están incluidas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, van incluidas en el precio."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Atienden notebooks y PC de escritorio?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, trabajamos con los dos."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué medios de pago aceptan?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Aceptamos todos los medios de pago."
+      }
+    }
+  ]
+}
+    </script>
 </head>
 
 <body>
@@ -311,6 +418,38 @@
             </ul>
             <a href="https://wa.me/56967040662?text=Hola%20Tech%20Care,%20quiero%20aprovechar%20la%20PROMO%20Revive%20tu%20PC%20(Plan%20C)"
                 class="btn-techcare">¡Quiero la Promo!</a>
+        </div>
+
+        <div class="card faq">
+            <h2>Preguntas frecuentes</h2>
+            <details>
+                <summary>¿Cuánto demora el servicio?</summary>
+                <p>El equipo queda listo en un plazo de hasta 48 horas.</p>
+            </details>
+            <details>
+                <summary>¿Tiene garantía?</summary>
+                <p>Sí. Todos los trabajos tienen 3 meses de garantía.</p>
+            </details>
+            <details>
+                <summary>¿Pierdo mis archivos al formatear?</summary>
+                <p>En el Plan B y en el Pack "Revive tu PC" respaldamos hasta 20 GB de tus archivos. El Plan A no incluye respaldo.</p>
+            </details>
+            <details>
+                <summary>¿Qué versión de Windows instalan?</summary>
+                <p>Windows 10 u 11.</p>
+            </details>
+            <details>
+                <summary>¿Las licencias de Windows y Office están incluidas?</summary>
+                <p>Sí, van incluidas en el precio.</p>
+            </details>
+            <details>
+                <summary>¿Atienden notebooks y PC de escritorio?</summary>
+                <p>Sí, trabajamos con los dos.</p>
+            </details>
+            <details>
+                <summary>¿Qué medios de pago aceptan?</summary>
+                <p>Aceptamos todos los medios de pago.</p>
+            </details>
         </div>
 
         <div class="footer">
